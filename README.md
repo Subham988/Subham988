@@ -4,7 +4,7 @@
   <a href="https://subham988.github.io/portfolio/">
     <img src="https://img.shields.io/badge/🌐_Live_Portfolio-subham988.github.io/portfolio-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/subham-agrahari">
+  <a href="https://www.linkedin.com/in/subham-agrahari-b75a4a209/">
     <img src="https://img.shields.io/badge/LinkedIn-Subham_Agrahari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:subhamagrahari844@gmail.com">
@@ -16,11 +16,12 @@
 
 ### 👨‍💻 About Me
 
-I am a **Power Platform Developer & Automation Specialist** with **3.5+ years of enterprise experience** building mission-critical automation solutions, robotic process automations (RPA), and low-code applications across **PwC**, **Cognizant**, and **Ericsson**.
+I am a **Power Platform Developer & Automation Specialist** with **4 years of enterprise experience** building mission-critical automation solutions, robotic process automations (RPA), and low-code applications across **PwC**, **Cognizant**, and **Ericsson**.
 
 - 💼 **Current Role**: Associate at **PwC** (Pune, India)
 - 🎓 **Education**: B.Tech in Computer Science & Engineering (DGPA: **9.48 / 10**) from *Guru Nanak Institute of Technology*
 - 🏅 **Microsoft Certifications**:
+  - **AB-620**: Microsoft Certified AI Agent Builder Associate
   - **PL-400**: Microsoft Certified Power Platform Developer Associate
   - **PL-500**: Microsoft Power Automate RPA Developer Associate
 - 🌐 **Interactive Portfolio**: [subham988.github.io/portfolio](https://subham988.github.io/portfolio/)
@@ -31,6 +32,7 @@ I am a **Power Platform Developer & Automation Specialist** with **3.5+ years of
 
 | Credential | Issuer | Description |
 | :--- | :--- | :--- |
+| **AB-620** | Microsoft | AI Agent Builder Associate (Copilot Studio & Integrated AI Solutions) |
 | **PL-400** | Microsoft | Power Platform Developer Associate |
 | **PL-500** | Microsoft | Power Automate RPA Developer Associate |
 | **Recognition for Project Success** | Corporate | Recognized for flawless production implementation and readiness |
@@ -74,7 +76,7 @@ I am a **Power Platform Developer & Automation Specialist** with **3.5+ years of
 ### 📬 Connect With Me
 
 - 🌐 **Portfolio**: [subham988.github.io/portfolio](https://subham988.github.io/portfolio/)
-- 💼 **LinkedIn**: [linkedin.com/in/subham-agrahari](https://www.linkedin.com/in/subham-agrahari)
+- 💼 **LinkedIn**: [linkedin.com/in/subham-agrahari-b75a4a209](https://www.linkedin.com/in/subham-agrahari-b75a4a209/)
 - ✉️ **Email**: [subhamagrahari844@gmail.com](mailto:subhamagrahari844@gmail.com)
 - 📞 **Phone / WhatsApp**: [+91 9883244752](tel:+919883244752)
 - 📍 **Location**: Kolkata, India (Open to Remote & Relocation)
